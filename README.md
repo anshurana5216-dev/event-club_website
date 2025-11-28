@@ -1,1 +1,1 @@
-# event-club_website
+#event and club website of college
