@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+     
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    width: calc(200%); /* because we duplicate the images */
+    animation: slide 20s linear infinite;
+}
+
+.slider img {
+    width: 50vw;     
+    height: 60vh;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+/* Animation */
+@keyframes slide {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+
+}
+
+
+
+        /* body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        } */
+
+      
+
+        .form-box{
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #0d6efd;
+            border: none;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background: #0b5ed7;
+        }
+
+                 
+        body{
+            background-image: url("paper-style-smooth-background_52683-64676.avif");
+              background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+        }
+
+        #project{
+            text-align: center;
+        }
+
+        #contact{
+            text-align: center;
+        }
+
+     
+    </style>
+</head>
+<body>
+    <div style="  align-items: center;" ><img  src="ABESEngineer-removebg-preview.png"></div>
+
+    <section id="kalakrit" >
+   
+    <div class="abouthead">
+        <h1 style="text-align: center;"   >ABOUT US</h1>
+        <br>
+       <h2 style="text-align: center;">kalakrit</h2>
+       <P style="text-align: center;">Unleash your creativity and discover your talent with us.</P> </div>
+
+
+       <div class="para" style="text-align: center;"> 
+        <p>
+The Cultural Club of ABES is a vibrant club of our college known for its exceptional  events in  the domains <br>of Dance,  Singing & Fashion. With a cultural tradition & high spirited artistic performances,  we aim to <br> ignite the creative spirit within our engineering community. Students who have engaged in our programs receive a <br>comprehensive experience that enhances their professional and personal development in addition to their engineering.  <br>
+
+We are renowned for our victories in multiple inter-college events, showcasing the remarkable talent  and dedication  <br>of our members. The cultural club offers a range of events,  workshops, and team-building guidance to enhancebr
+ <br>members' skills, and organizes  various activities to inspire creativity and foster community engagement.</p>
+       </div>
+
+       <br>
+
+
+
+
+
+
+
+         <h2 style="text-align: center;"  >CLUB REGISTRATION</h2>
+
+    <div class="form-box">
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile No:</label>
+            <input type="text" placeholder="Enter your mobile number" required>
+
+            <label>Admission Number:</label>
+            <input type="text" placeholder="Enter your admission number" required>
+
+            <label>Select Domain:</label>
+            <select required>
+                <option value="">-- Choose a domain--</option>
+                <option>Dance </option>
+                <option>Music</option>
+                <option>Drama</option>
+                <option>Technical</option>
+                <option>Photography</option>
+                <option>promotion</option>
+            </select>
+
+            <div><img src="QR_code_for_mobile_English_Wikipedia.svg (1).png" height="150px"  width="150px"></div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    
+    
+            </form>
+        </div> 
+    </section>
+
+
+
+
+
+    <section>
+    <h1 style="text-align: center;">Photos</h1>
+
+    <div class="slider">
+        <div class="slider-track">
+
+            <!-- ORIGINAL IMAGES -->
+            <img src="Singing_Manthan_-_Lakshita_dpp7ra.jpg">
+            <img src="Fashion_show_genero_-_Lakshita_kxibw2.jpg">
+            <img src="photo_gallery_6_BOB_TechFest_-_Lakshita_ytr04k.jpg">
+            <img src="Genero_Dance_-_Lakshita_alrk7b.jpg">
+
+            <!-- DUPLICATE IMAGES (for seamless loop) -->
+            <img src="Singing_Manthan_-_Lakshita_dpp7ra.jpg">
+            <img src="Fashion_show_genero_-_Lakshita_kxibw2.jpg">
+            <img src="photo_gallery_6_BOB_TechFest_-_Lakshita_ytr04k.jpg">
+            <img src="Genero_Dance_-_Lakshita_alrk7b.jpg">
+
+        </div>
+    </div>
+</section>
+
+    
+
+
+
+
+<section id="project">
+    <h1>Project</h1>
+
+    <div class="project">
+        <h2>Diwali Delight</h2>
+
+        <article>During the festive occasion of Diwali, Kalakrit: The Cultural Club of ABES carried out a compassionate gesture by delivering food and snacks to impoverished youngsters in slum regions through its "Humans of ABES" (HOA) association. The goal of this effort was to spread the joy and warmth of Diwali to everyone, even those without the financial means. By visiting several slums, the club members gave the children tasty treats and made them happy, emulating the real spirit of the festival of lights.</article>
+
+    </div>
+</section>
+
+
+<section id="contact">
+
+    <div class="contactus">
+
+        <h1>contactus</h1>
+        <a href="#email" style="text-align: none; color: black;">cultural.club @abes.ac.in</a>
+    </div>
+</section>
+</body>
+</html>

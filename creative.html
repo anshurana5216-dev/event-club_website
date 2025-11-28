@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>creative</title>
+    
+</head>
+<style>
+ .about{
+    text-align: center;
+ }
+
+
+    .form-box{
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #0d6efd;
+            border: none;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background: #0b5ed7;
+        }
+
+          .slider {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slide-track {
+        display: flex;
+        width: calc(700px * 6); /* 3 images × repeated twice */
+        animation: scroll 20s linear infinite;
+    }
+
+    .slide-track img {
+        width: 700px;
+        height: 700px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-2100px); } /* 700px × 3 images */
+    }
+
+
+    #conatact{
+        text-align: center;
+        align-items: center;
+       
+    }
+        body{
+            background-image: url("paper-style-smooth-background_52683-64676.avif");
+              background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+        }
+     
+</style>
+<body>
+      <div style="  align-items: center;" ><img  src="ABESEngineer-removebg-preview.png"></div>
+
+
+    <section>
+
+    </section>
+
+    <section class="about">
+        <div>
+            <h1>About creative-U</h1>
+            <article>Step into the vibrant world of Creative-U Club, where artistry knows no bounds and imagination takes flight. Our mission is to cultivate a tight-knit community that not only nurtures budding talents but also serves as a dynamic hub for artistic expression. With a vision to ignite the spark of creativity in every soul, we aim to unite artists under one roof, fostering collaboration and celebrating the diverse tapestry of human imagination.
+
+From T-shirt designing to wall painting, Creative U offers a kaleidoscope of activities designed to unleash the inner artist in every student. Beyond honing artistic skills, our club endeavors to create an environment where ideas flow freely, connections are forged, and leadership qualities are cultivated. Join us on this exhilarating journey of self-discovery and creative exploration, where every stroke of the brush and every splash of color tells a story of passion and inspiration.</article>
+        </div>
+    </section>
+
+
+    <section>
+             <h2>CLUB REGISTRATION</h2>
+
+    <div class="form-box">
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile No:</label>
+            <input type="text" placeholder="Enter your mobile number" required>
+
+            <label>Admission Number:</label>
+            <input type="text" placeholder="Enter your admission number" required>
+
+            <label>Select Domain:</label>
+            <select required>
+                <option value="">-- Choose a domain--</option>
+                <option>Decoration </option>
+                <option>art&craft</option>
+               
+                <option>Technical</option>
+                <option>Photography</option>
+                <option>promotion</option>
+            </select>
+
+            <div><img style="margin-left: 150px;" src="QR_code_for_mobile_English_Wikipedia.svg (1).png" height="150px"  width="150px">
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    </section>
+
+
+
+    <section>
+    <h1>Past Events</h1>
+
+    <div class="slider">
+        <div class="slide-track">
+            <!-- Your images (repeat them twice for continuous effect) -->
+            <img src="Photo_Gallery_5_turcxb.jpg">
+            <img src="Photo_Gallery_6_waosng.jpg">
+            <img src="Photo_Gallery_8_ojuk4m.jpg">
+
+            <!-- Repeat again -->
+            <img src="Photo_Gallery_5_turcxb.jpg">
+            <img src="Photo_Gallery_6_waosng.jpg">
+            <img src="Photo_Gallery_8_ojuk4m.jpg">
+        </div>
+    </div>
+</section>
+
+
+    <!-- <section>
+        <h1>Past Events</h1>
+
+        <div>
+            <img src="Photo_Gallery_5_turcxb.jpg" height="700px" width="700px">
+            <img src="Photo_Gallery_6_waosng.jpg" alt="" height="700px" width="700px">
+            <img src="Photo_Gallery_8_ojuk4m.jpg" alt="" height="700px" width="700px">
+        </div>
+    </section> -->
+
+
+<section id="contact">
+
+    <h1 style="text-align: center;">Contact Us</h1>
+
+    <div style="text-align: center;">
+        <a  style="text-decoration: none; color: black;" href="##">creative-u@abes.ac.in</a>
+    </div>
+
+</section>
+
+
+    <footer style="text-align: center;">
+        <p>© 2025 ABES College | All Rights Reserved</p>
+    </footer>
+
+    
+</body>
+</html>

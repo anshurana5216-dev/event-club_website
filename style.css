@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+ body {
+   
+    background-image: url("colorful-image-sunset-with-colorful-background_520665-30578.avif") ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+} 
+
+/* Header */
+header {
+    background:  rgb(98, 54, 47);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #995b56;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Home Section */
+.home-section {
+    background: url("") no-repeat center/cover;
+    color: white;
+    padding: 80px 20px;
+}
+
+.home-section h2 {
+    font-size: 35px;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+#events{
+    color: white;
+}
+
+.event-card {
+    width: 300px;
+    background: black;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+  color: white;
+    margin-top: 70px;
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.event-card button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #2980b9;
+    color: black;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.event-card button:hover {
+    background: #1a5276;
+}
+
+/* Registration Form */
+.form-box {
+    width: 350px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+form button {
+    background: #27ae60;
+    color:black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1e8449;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#contact{
+    color: white;
+}
+
+
+
+.club img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+
+
+
+.club{
+
+      width: 300px;
+    background: black;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+   
+    margin-left: 570px;
+    margin-top: 50px;
+   
+    
+
+}
+
+#clubss{
+    color: white;
+}
+
+
+#clubs{
+    color: white;
+}
+
+
+.event-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out; /* smooth zoom */
+}
+
+/* Hover effect */
+.event-card:hover img {
+    transform: scale(1.08); /* zoom on hover */
+}
+
+
+.club img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out; /* smooth transition */
+}
+
+/* Hover effect */
+.club:hover img {
+    transform: scale(1.08); /* zoom effect */
+}

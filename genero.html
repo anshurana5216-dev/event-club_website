@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<style>
+    .about{
+        text-align: center;
+
+    }
+
+     .form-box{
+            width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #0d6efd;
+            border: none;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background: #0b5ed7;
+        }
+
+        body{
+            background-image: url("pngtree-stunning-red-and-blue-smoke-images-for-download-image_16191211.jpg");
+              background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+        }
+
+/* 
+        .slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider img {
+    height: 300px;
+    width: 300px;
+    margin-right: 20px;
+}
+
+.slide-track {
+    display: flex;
+    animation: scroll 25s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+} */
+
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider img {
+    height: 300px;
+    width: 300px;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+.slide-track {
+    display: flex;
+    animation: scroll 25s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+#contact{
+    text-align: center;
+    color: white;
+}
+
+
+     
+</style>
+<body>
+
+    <section>
+        <div style="display: flex; gap: 500px;">
+        <img src="genero-removebg-preview.png" height="200px" width="200px">
+        <h1 style="color: white;">GENERO</h1>
+        </div>
+
+        <div class="about">
+            <h1 style="color: white;">About </h1>
+            <article style="color: white;">ABES Genero Fest is an annual techno-cultural festival held at ABES Engineering College in Ghaziabad. The event features a wide range of competitions and activities, including technical events, cultural performances, e-gaming, and entertainment, with recent editions having themes like "The Sacred Legacy" for its 11th edition, which also celebrated the college's 25th anniversary. It aims to provide a platform for students from various colleges to interact and showcase their talents. 
+What it is: An annual techno-cultural festival.
+Where: ABES Engineering College, Ghaziabad.
+Events: Includes technical, cultural, and informal competitions, e-gaming, and star nights.
+Purpose: To foster interaction among students and provide a platform for academic and co-curricular development.
+Recent Edition (Genero '25):
+Theme: "The Sacred Legacy".
+Significance: Celebrated the college's 25th anniversary. 
+</article>
+        </div>
+
+
+
+
+
+
+    </section>
+
+    <br>
+
+    <section>
+        <div class="Registration">
+            <h1 style="text-align: center;">Registration form</h1>
+
+             <div class="form-box">
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label> college Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile No:</label>
+            <input type="text" placeholder="Enter your mobile number" required>
+
+            <label>Admission Number:</label>
+            <input type="text" placeholder="Enter your admission number" required>
+
+        
+
+            <div><img style="margin-left: 150px;" src="QR_code_for_mobile_English_Wikipedia.svg (1).png" height="150px"  width="150px"> 
+            <p style="text-align: center; margin-top: 5px;">sacn and pay registration fee</p></div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+        </div>
+    </section>
+
+
+    <!-- <section>
+        <div>
+            <h1>Past Event</h1>
+            <img src="2023.webp" height="700px" width="700px">
+            <img src="Genero.jpg"  height="700px" width="700px">
+
+        <img src="hq720.jpg" height="700px" width="700px" >
+        <img src="Genero_Dance_-_Lakshita_alrk7b.jpg" height="700px" width="700px" >
+        <img src="images.jpeg" alt="" height="500px" width="500px">
+        </div>
+    </section>
+     -->
+
+
+
+<section class="slider">
+    <div class="slide-track">
+        <img src="2023.webp">
+        <img src="Genero.jpg">
+        <img src="hq720.jpg">
+        <img src="Genero_Dance_-_Lakshita_alrk7b.jpg">
+        <img src="images.jpeg">
+
+        <!-- Duplicate images for infinite loop -->
+        <img src="2023.webp">
+        <img src="Genero.jpg">
+        <img src="hq720.jpg">
+        <img src="Genero_Dance_-_Lakshita_alrk7b.jpg">
+        <img src="images.jpeg">
+    </div>
+</section>
+
+
+
+<section id="contact">
+    <h1>contact us</h1>
+
+    <a href="##"  style="text-align: center; text-decoration: none; color: white;">genero@abes.ac.in</a>
+
+
+</section>
+
+
+ 
+
+    <footer style="text-align: center; color: white;">
+        <p>© 2025 ABES College | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
